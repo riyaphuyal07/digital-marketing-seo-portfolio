@@ -17,7 +17,7 @@ A website audit project involving practical SEO analysis, Google Search Console,
 
 A practical SEO website assessment involving keyword research, on-page SEO analysis, website evaluation, and optimization recommendations.
 
-[View JO Marketing Assignment](#)
+[View JO Marketing Assignment](https://github.com/riyaphuyal07/jo-marketing-website-seo-practice)
 
 ### 4. Sales Analysis Dashboard
 
