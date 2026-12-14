@@ -1,25 +1,24 @@
-# Digital Marketing & SEO Portfolio
+## Practical Projects & Assignments
 
-## About
+### 1. SEO Fundamentals & Keyword Research
+**The Cozy Corner – Kathmandu Cafe Guide**
 
-Welcome to my Digital Marketing and SEO Portfolio.
+A foundational SEO practice project covering SEO fundamentals, keyword research, keyword selection, and basic SEO practices.
 
-## Portfolio Contents
+[View Portfolio PDF](Digital_Marketing_SEO_Portfolio.pdf)
 
-1. Keyword Research
-2. On-Page SEO & Blog Optimization
-3. Social Media Marketing & Audience Research
-4. Off-Page SEO & Link Building
+### 2. Practical SEO Website Audit
 
-## Skills
+A website audit project involving practical SEO analysis, Google Search Console, Google Analytics 4, and website performance monitoring.
 
-- Keyword Research
-- On-Page SEO
-- Blog Content Optimization
-- Audience Research
+[View SEO Website Audit](https://github.com/riyaphuyal07/seo-website-audit)
 
-## Tools & Platforms
+### 3. JO Marketing – Practical SEO Assessment
 
-- Microsoft Word
-- Microsoft Excel
-- GitHub
+A practical SEO website assessment involving keyword research, on-page SEO analysis, website evaluation, and optimization recommendations.
+
+[View JO Marketing Assignment](#)
+
+### 4. Sales Analysis Dashboard
+
+An Excel-based project focused on sales data analysis and dashboard creation.
